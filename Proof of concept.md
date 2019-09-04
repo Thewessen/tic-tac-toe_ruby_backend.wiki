@@ -61,7 +61,7 @@ backend logic.
 
 Extra steps:
 
-1. Creating a many to many realionship between nicknames and games in the
+1. Creating a many to many relationship between nicknames and games in the
    backend.
 2. Displaying all the available nicknames in the frontend.
 2. Using this relationship in the frontend, by creating the relationship after

@@ -8,7 +8,7 @@ service. And setting up the bindings manually.
 
 It feels strange the service could only get access through the model data
 through the controllers. And when you feed it the data too soon, the data isn't
-ready yet.  This should be fixable by utilizing the Promise based api.
+ready yet. This should be fixable by utilizing the Promise based api.
 Something I could do better in the futher.
 
 TODO: Cleaning up the styling?
