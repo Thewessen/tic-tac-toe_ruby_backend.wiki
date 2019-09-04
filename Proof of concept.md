@@ -50,7 +50,6 @@ source other then directly linked databases. Let's see what I can make of it.
 4. Creating some logic playing the game.
 5. Storing the (unfinished) game in the backend.
 6. Creating some backend logic for updating the game change.
-7. Deleting a finished game.
 
 If this could be done just today, I would be happy. But considering all steps
 involve some learning, two days should be more realistic.
