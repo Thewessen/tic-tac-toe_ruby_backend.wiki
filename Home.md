@@ -12,7 +12,7 @@ Ruby on Rails and Emberjs. The repositories for these projects can be found here
 
 ### Disclaimer
 
-Creating this app surves two purposes:
+Creating this app serves two purposes:
 
 1. Creating an app for the job interview.
 2. Learning both languages/frameworks.
@@ -26,7 +26,7 @@ both frameworks (the learning part).
 ### Ruby on Rails
 
 I have no experience with the Ruby programming language. Let alone the Ruby on Rails
-framework. I just recently divide into Laravel (php framework) which helped my
+framework. I just recently dived into Laravel (php framework) which helped my
 learning process quite a bit.
 
 This app doesn't need much of a backend too run. But, creating this app also
@@ -34,13 +34,15 @@ for learning, I wanted to make the backend an almost equal part of the app.
 
 ### Emberjs
 
-Coming from Angular and React, I thouged working with Emberjs wouldn't be that
-much different. But I was naive. A
+Coming from Angular and React, I thougt working with Emberjs wouldn't be that
+much different. But I was naive. A big difference is the use of classes vs
+Ember Object, and the way they are used for databindings. It wasn't until the
+last day I realized what Emberjs and Ember Object are all about.
 
 
 ### If I just had more time...
 
-Creating this App was create! It made me cover quite a lot of ground in the
+Creating this App was great! It made me cover quite a lot of ground in the
 Emberjs framework. For learning, their are some parts I didn't cover, and would
 have if I had more time:
 
@@ -53,6 +55,7 @@ have if I had more time:
 
 For development purposes:
 
+- Scoring and 'next game' option.
 - Proper error handling.
   - _their are still way's to break the game. For example: when the backend api is unavailable_
 - Creating a 'load' and 'save' game option.
